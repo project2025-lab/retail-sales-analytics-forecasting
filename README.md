@@ -22,6 +22,8 @@ An end-to-end retail analytics project in Python: sales analysis, a 6-month reve
 3. **Segmentation:** each store is profiled on 9 features (revenue, units, orders, average discount, rating, stock, promotion rate, returning-customer rate, average order value), standardised and clustered with K-Means (k = 3) into High Performer, Mid Performer and Growth Opportunity.
 
 ## Key results (on the synthetic data)
+
+![Revenue forecast](outputs/revenue_forecast.png
 - Total revenue ≈ ₹369.5 crore across 73,000 orders
 - Clear seasonality: February is the weakest month, March and August are among the strongest
 - Forecast in-sample MAPE ≈ 2.4%
