@@ -1,0 +1,9 @@
+Store,Location,Region,revenue_cr,segment
+STR_101,Mumbai,West,55.47,High Performer
+STR_102,Bangalore,South,54.3,High Performer
+STR_104,Chennai,South,52.1,High Performer
+STR_105,Pune,West,49.76,High Performer
+STR_106,Hyderabad,South,45.84,Mid Performer
+STR_108,Ahmedabad,West,43.72,Growth Opportunity
+STR_103,Delhi,North,35.53,Mid Performer
+STR_107,Kolkata,East,32.79,Growth Opportunity
